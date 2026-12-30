@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mis XV Años · Eivery Nicoll</title>
+<meta name="description" content="Te invito a celebrar mis XV años el 15 de enero de 2027.">
+<meta property="og:title" content="Mis XV Años · Eivery Nicoll">
+<meta property="og:description" content="Viernes 15 de enero de 2027 · 7:00 p. m. · Salón Social Consentimiento">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://invitacionesconhistorias.github.io/misxveivery/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7d6df">
+<link rel="preload" as="image" href="sobre.webp"><link rel="preload" as="image" href="sobre_base.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light only;--rosa:#b8636e;--rosa-os:#8f4652;--rosa-cla:#f7e2e3;--oro:#c9927c;--oro-os:#99604f;--texto:#4a2b31;--suave:#6e4c52}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:#efd0d5;overflow-x:clip}
+body{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;color:var(--texto);font-variant-numeric:lining-nums}
+body.lock{overflow:hidden;height:100svh}
+main{max-width:560px;margin:0 auto;background:var(--rosa-cla);container-type:inline-size;position:relative;box-shadow:0 0 40px rgba(120,40,70,.15)}
+.img{display:block;width:100%;height:auto}
+.sec{position:relative;overflow:hidden}
+.ov{position:absolute;text-align:center;z-index:2}
+.scr{font-family:'Pinyon Script',cursive;font-weight:400;color:var(--rosa);line-height:1.1}
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:2.2cqw;font-family:inherit;font-weight:700;font-size:4.2cqw;letter-spacing:.16em;color:#fff;background:linear-gradient(180deg,#cf7f88,#a8545f);border:1.5px solid #ecc4b0;border-radius:10cqw;padding:3.2cqw 7cqw;cursor:pointer;text-decoration:none;box-shadow:0 1.5cqw 4cqw rgba(160,40,90,.3);white-space:nowrap}
+.btn svg{width:5cqw;height:5cqw}
+
+/* ===== PORTADA ===== */
+#cover{position:fixed;inset:0;z-index:100;background:#eac3c9;overflow:hidden;display:flex;align-items:center;justify-content:center;transition:opacity 1s ease}
+#cover.hide{opacity:0;pointer-events:none}
+.stage{position:relative;flex:none;width:max(100vw,100svh*0.5628);height:calc(max(100vw,100svh*0.5628)/0.5628);transform-origin:50% 40%;transition:transform 1.9s cubic-bezier(.6,0,.3,1);container-type:inline-size}
+@media (min-width:600px){.stage{width:max(560px,100svh*0.5628);height:calc(max(560px,100svh*0.5628)/0.5628)}}
+.stage img{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;z-index:6;left:50.48%;top:63.28%;width:21cqw;height:21cqw;transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent;cursor:pointer;animation:sealp 2.2s ease-in-out infinite}
+@keyframes sealp{0%,100%{box-shadow:0 0 0 0 rgba(255,220,235,.7)}50%{box-shadow:0 0 0 4cqw rgba(255,220,235,0)}}
+.open .seal{animation:sealgo .9s ease forwards;pointer-events:none}
+@keyframes sealgo{0%{box-shadow:0 0 0 0 rgba(255,255,255,.9)}100%{box-shadow:0 0 0 60cqw rgba(255,240,246,0)}}
+.stage{perspective:180cqw}
+.inner{position:absolute;inset:0;clip-path:polygon(10.41% 43.78%,90.12% 43.78%,50.48% 60.53%);background:linear-gradient(180deg,#b9737f 0%,#d79ea7 50%,#efc9ce 100%);z-index:1}
+.cardw{position:absolute;inset:0;z-index:2;clip-path:polygon(0 0,100% 0,100% 43.8%,90.12% 43.8%,50.48% 60.53%,10.41% 43.8%,0 43.8%)}
+.card{position:absolute;left:18%;right:18%;top:46%;height:27%;background:linear-gradient(180deg,#fffaf8,#fbecee);border:.5cqw solid #d6a38f;outline:.4cqw solid #fff;outline-offset:-2.2cqw;border-radius:2cqw;box-shadow:0 2cqw 6cqw rgba(90,30,50,.35);text-align:center;padding-top:4cqw;transition:transform 1.4s cubic-bezier(.3,.7,.3,1)}
+.card svg{width:13cqw;color:#c9927c;margin:0 auto;display:block}
+.card .c1{font-family:'Pinyon Script',cursive;font-size:8cqw;color:#b8636e;line-height:1.1}
+.card .c2{font-family:'Pinyon Script',cursive;font-size:12cqw;color:#8f4652;line-height:1;white-space:nowrap}
+.card .c3{font-size:3.6cqw;letter-spacing:.22em;color:#99604f;font-weight:700;margin-top:1.5cqw}
+.rise .card{transform:translateY(-62%)}
+.flap{position:absolute;inset:0;z-index:4;transform-origin:50% 43.78%;transform-style:preserve-3d;transition:transform 1.3s cubic-bezier(.45,.05,.3,1)}
+.flap .ff,.flap .fb{position:absolute;inset:0;clip-path:polygon(10.41% 43.78%,90.12% 43.78%,50.48% 60.53%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flap .ff{clip-path:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 941 1672' preserveAspectRatio='none'%3E%3Cpolygon points='98,732 848,732 475,1012'/%3E%3Ccircle cx='475' cy='1058' r='98'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 941 1672' preserveAspectRatio='none'%3E%3Cpolygon points='98,732 848,732 475,1012'/%3E%3Ccircle cx='475' cy='1058' r='98'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;background:url(sobre.webp) 0 0/100% 100% no-repeat}
+.flap .fb{transform:rotateX(180deg);background:linear-gradient(0deg,#f8e1e3,#e6b3ba)}
+.flapup .flap{transform:rotateX(178deg)}
+.flapback .flap{z-index:1}
+.zoom .stage{transform:scale(2.6)}
+
+.flash{position:absolute;inset:0;background:radial-gradient(circle,#fff,#fdf0f1 60%,#f4d3d7);opacity:0;pointer-events:none;transition:opacity .9s ease .9s;z-index:5}
+.zoom .flash{opacity:1}
+.flash{transition:opacity .9s ease 1s}
+.chint{position:absolute;left:0;right:0;bottom:calc(5svh + env(safe-area-inset-bottom));text-align:center;z-index:6;pointer-events:none;transition:opacity .5s}
+.chint span{display:inline-block;padding:11px 26px;border-radius:30px;background:rgba(255,246,249,.88);border:1px solid #ecc4b0;color:var(--rosa-os);font-weight:700;font-size:15px;letter-spacing:.2em;box-shadow:0 6px 18px rgba(0,0,0,.25);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.open .chint{opacity:0}
+
+/* destellos y pétalos */
+.spk{position:absolute;inset:0;pointer-events:none;z-index:3}
+.spk i{position:absolute;width:3.2cqw;height:3.2cqw;background:radial-gradient(circle,#fff 0 18%,rgba(255,225,238,.95) 32%,transparent 66%);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:tw 3s ease-in-out infinite;opacity:0}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+#fx i{position:absolute;top:-30px;width:12px;height:10px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,#f8d0d6,#de98a3);opacity:.75;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+
+/* ===== MONOGRAMA / FOTO ===== */
+.mono .ov{left:10%;right:10%;top:74.5%}
+.mono .nm{font-size:14cqw;color:var(--rosa-os);text-shadow:0 .4cqw 1.2cqw rgba(255,255,255,.6)}
+.mono .dt{font-size:4.6cqw;letter-spacing:.34em;color:var(--oro-os);font-weight:700;margin-top:2cqw;padding-left:.34em}
+.foto{background:#2a2426}
+.foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(180deg,rgba(247,226,227,0),#f7e2e3);z-index:1}
+.foto .ov{left:6%;right:6%;top:2.4%}
+.foto .nm{font-size:13cqw;color:#fff;text-shadow:0 0 3cqw rgba(255,215,220,.7),0 .5cqw 1.5cqw rgba(0,0,0,.5)}
+/* ===== FRASE ===== */
+.frase{text-align:center;padding:10cqw 10% 13cqw;background:linear-gradient(180deg,#f7e2e3,#fbeff0 50%,#f6dfe1)}
+.bfly{width:20cqw;margin:0 auto 2cqw;display:block;color:var(--rosa);animation:alas 3s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes alas{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.72)}}
+.frase p.t{font-size:5.6cqw;line-height:1.55;font-style:italic;color:var(--texto);margin-top:3cqw}
+.frase .sig{font-size:13cqw;color:var(--rosa-os);margin-top:5cqw}
+.sep{width:44cqw;height:1px;margin:6cqw auto 0;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+/* ===== FECHA ===== */
+.fecha{text-align:center;padding:12cqw 8% 12cqw;background:radial-gradient(ellipse at 50% 30%,#fff5f6 0%,#f9e4e6 55%,#f2d2d6 100%)}
+.fecha::before,.fecha::after{content:"";position:absolute;left:4%;right:4%;height:1px;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+.fecha::before{top:4cqw}.fecha::after{bottom:4cqw}
+.crown{width:20cqw;margin:0 auto 3cqw;color:var(--oro)}
+.lead{font-size:5cqw;line-height:1.5;color:var(--suave);max-width:86%;margin:0 auto 7cqw}
+.fday{font-size:4.6cqw;letter-spacing:.32em;color:var(--oro-os);font-weight:700;padding-left:.32em}
+.frow{display:flex;align-items:center;justify-content:center;gap:4cqw;margin:2cqw 0}
+.frow span{flex:1;max-width:24cqw;padding:1.6cqw 0;border-top:1px solid var(--oro);border-bottom:1px solid var(--oro);font-size:4.6cqw;letter-spacing:.22em;font-weight:700;color:var(--rosa-os)}
+.frow b{font-size:22cqw;line-height:1;font-weight:600;color:var(--rosa)}
+.fhr{font-size:5.4cqw;letter-spacing:.2em;font-weight:700;color:var(--rosa-os);margin-top:1cqw}
+.cal{margin:8cqw auto 0;width:86%;background:rgba(255,255,255,.75);border:1px solid #e7c3b5;border-radius:4cqw;padding:5cqw 5% 5cqw;box-shadow:0 2cqw 5cqw rgba(150,70,80,.12)}
+.cal .mes{font-size:9.5cqw;margin-bottom:2cqw}
+.cal .grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:2cqw}
+.cal .grid u{text-decoration:none;font-size:3.4cqw;letter-spacing:.1em;color:var(--oro-os);font-weight:700}
+.cal .grid b{position:relative;font-size:4.8cqw;font-weight:600;color:var(--texto);line-height:8cqw}
+.cal .grid b.hit{color:#fff;z-index:0}
+.cal .grid b.hit::before{content:"";position:absolute;left:50%;top:50%;width:9cqw;height:9cqw;transform:translate(-50%,-50%);border-radius:50%;background:var(--rosa);z-index:-1}
+.cal .grid b.hit svg{position:absolute;left:50%;top:50%;width:12cqw;height:12cqw;transform:translate(-50%,-50%);fill:none;stroke:var(--oro);stroke-width:1.4;stroke-dasharray:107;stroke-dashoffset:107;transition:stroke-dashoffset 1.8s ease .4s}
+.cal .grid b.hit i{position:absolute;right:-2.6cqw;top:-3.4cqw;width:6cqw;height:6cqw;color:var(--rosa-os)}
+.cal.in .grid b.hit svg{stroke-dashoffset:0}
+.cdt{font-size:11cqw;margin:9cqw 0 4cqw}
+.cd{display:flex;justify-content:center;gap:2.8cqw}
+.cd div{width:19cqw;padding:3.4cqw 0 2.6cqw;background:#fff;border:1px solid #e7c3b5;border-radius:3cqw;box-shadow:0 1.5cqw 4cqw rgba(150,70,80,.14)}
+.cd b{display:block;font-size:9cqw;line-height:1;font-weight:600;color:var(--rosa-os)}
+.cd small{display:block;font-size:3cqw;letter-spacing:.2em;font-weight:700;color:var(--oro-os);margin-top:1.4cqw;padding-left:.2em}
+.fecha .btn{margin-top:8cqw}
+/* ===== RECEPCIÓN + VESTIMENTA ===== */
+.rec .r1{left:15%;right:15%;top:21.6%}
+.rec .r1 .scr{font-size:12cqw;color:var(--rosa-os);line-height:1}
+.rec .r1 .hr{font-size:5cqw;letter-spacing:.2em;font-weight:700;color:var(--oro-os);margin-top:2cqw}
+.rec .r1 .nm{font-size:6cqw;line-height:1.15;font-weight:700;color:var(--texto);margin-top:2.4cqw}
+.rec .r1 .ad{font-size:4.8cqw;color:var(--suave);margin-top:1cqw}
+.rec .mapb{display:inline-flex;align-items:center;gap:1.6cqw;margin-top:4cqw;padding:2.6cqw 6cqw;border-radius:8cqw;background:linear-gradient(180deg,#cf7f88,#a8545f);border:1px solid #ecc4b0;color:#fff;font-weight:700;font-size:3.8cqw;letter-spacing:.14em;text-decoration:none;box-shadow:0 1cqw 3cqw rgba(150,70,80,.25)}
+.rec .mapb svg{width:3.8cqw;height:3.8cqw}
+.rec .v0{left:10%;right:10%;top:52.6%}
+.rec .v0 .scr{font-size:9cqw;color:var(--rosa-os);line-height:1}
+.rec .v1{left:22%;right:42%;top:71.0%}
+.rec .v1 .scr{font-size:7.6cqw;color:var(--rosa-os);line-height:1}
+.rec .v1 .k{font-size:4.2cqw;letter-spacing:.24em;font-weight:700;color:var(--oro-os);margin-top:0;padding-left:.24em}
+.rec .v1 .tx{font-size:5cqw;white-space:nowrap;font-style:italic;color:var(--texto);margin-top:.4cqw}
+.rec .v1 i.w{display:block;width:6.4cqw;height:6.4cqw;margin:1.6cqw auto 0;border-radius:50%;background:#fff;border:.7cqw solid #fff;box-shadow:0 0 0 1px var(--oro),0 1cqw 2cqw rgba(0,0,0,.12)}
+/* ===== SOBRES ===== */
+.sob{text-align:center;padding:12cqw 10% 13cqw;background:radial-gradient(ellipse at 50% 20%,#fdf3f4,#f6dde0 70%,#f0cfd4)}
+.sob .env{width:32cqw;margin:0 auto 3cqw;display:block;animation:flot 4s ease-in-out infinite}
+@keyframes flot{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6cqw)}}
+.sob .scr{font-size:13cqw;color:var(--rosa-os)}
+.sob p.t{font-size:5.2cqw;line-height:1.5;color:var(--texto);margin-top:3cqw}
+/* ===== CONFIRMACIÓN ===== */
+.cf{text-align:center;padding:12cqw 7% 13cqw;background:linear-gradient(180deg,#f0cfd4,#f7e2e3 40%,#f3d6da)}
+.cf .ttl{font-size:12cqw;line-height:1.05;margin-bottom:3cqw;color:var(--rosa-os)}
+.cf .sub{font-size:5cqw;line-height:1.45;color:var(--suave);margin:0 auto 5cqw;max-width:90%}
+.form{display:flex;flex-direction:column;gap:3cqw;background:rgba(255,255,255,.85);border:1px solid #e7c3b5;border-radius:4cqw;padding:5.5cqw 6%;box-shadow:0 2cqw 6cqw rgba(150,70,80,.14);text-align:left}
+.form label{font-size:3.5cqw;letter-spacing:.18em;color:var(--oro-os);font-weight:700;margin-bottom:-1.6cqw}
+.form input,.form textarea,.form select{width:100%;font-family:inherit;font-size:4.6cqw;font-weight:600;color:var(--texto);background:#fffafa;border:1px solid #e9cdd1;border-radius:2.5cqw;padding:2.8cqw 3.5cqw;outline:none}
+.form textarea{resize:none;height:19cqw}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--rosa)}
+.opts{display:flex;gap:3cqw}
+.opt{flex:1;font-family:inherit;font-size:4.2cqw;font-weight:700;padding:3cqw 2cqw;border-radius:8cqw;border:1px solid #e2b9c0;background:#fff;color:var(--rosa-os);cursor:pointer;transition:all .25s}
+.opt.sel{background:linear-gradient(180deg,#cf7f88,#a8545f);color:#fff;border-color:#a8545f}
+.form .btn{margin-top:1cqw;width:100%}
+.fmsg{font-size:4cqw;color:#a3233f;text-align:center;min-height:1em}
+.pase{display:none;margin:0 auto 5cqw;padding:3.4cqw 4cqw;border:1px solid #e7c3b5;border-radius:3cqw;background:#fff}
+.pase.show{display:block}
+.pase small{display:block;font-size:3.3cqw;letter-spacing:.24em;color:var(--oro-os);font-weight:700}
+.pase b{display:block;font-size:6.4cqw;color:var(--rosa-os);margin-top:1cqw;line-height:1.2}
+.pase span{display:block;font-size:4.4cqw;color:var(--texto);margin-top:.6cqw}
+/* ===== CIERRE ===== */
+.cierre .ov{left:12%;right:12%;top:66%}
+.cierre p.t{font-size:5.3cqw;line-height:1.5;font-style:italic;color:var(--texto)}
+.cierre .nm{font-size:13cqw;color:var(--rosa-os);margin-top:4cqw}
+.cierre .dt{font-size:4.2cqw;letter-spacing:.32em;color:var(--oro-os);font-weight:700;margin-top:1.4cqw;padding-left:.32em}
+
+#mbtn{position:fixed;right:max(14px,calc(50vw - 266px));bottom:calc(16px + env(safe-area-inset-bottom));z-index:90;width:46px;height:46px;border-radius:50%;border:1.5px solid #ecc4b0;background:rgba(168,84,95,.92);color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+#mbtn.show{display:flex}#mbtn svg{width:19px;height:19px}
+#yt{position:fixed;width:1px;height:1px;left:-10px;bottom:0;opacity:0;pointer-events:none}
+/* ===== MARCA ===== */
+.brand{background:#8f4652;color:#fbe9eb;text-align:center;padding:3.4cqw 6% 3.8cqw}
+.brand p{font-size:2.6cqw;letter-spacing:.3em;opacity:.85}
+.brand h4{font-family:'Pinyon Script',cursive;font-weight:400;font-size:6.4cqw;margin:.4cqw 0 1.6cqw;color:#fff}
+.brand .ic{display:flex;justify-content:center;gap:3.4cqw}
+.brand a{width:7.4cqw;height:7.4cqw;border-radius:50%;border:1px solid #ecc4b0;display:flex;align-items:center;justify-content:center;color:#fbe9eb}
+.brand svg{width:3.6cqw;height:3.6cqw}
+</style>
+</head>
+<body class="lock">
+
+<div id="cover" aria-label="Portada: toca el sello para abrir la invitación">
+  <div class="stage" id="stage">
+    <img src="sobre_base.webp" alt="Sobre rosa con sello de mariposa · Mis XV Eivery Nicoll">
+    <div class="inner"></div>
+    <div class="cardw"><div class="card"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 26h52M8 26l-3-17 13 9 14-15 14 15 13-9-3 17"/></svg><p class="c1">Mis XV Años</p><p class="c2">Eivery Nicoll</p><p class="c3">15 · 01 · 2027</p></div></div>
+    <div class="flap" id="flap"><div class="ff"></div><div class="fb"></div></div>
+    <button class="seal" type="button" aria-label="Abrir la invitación" onclick="abrir()"></button>
+    <div class="spk" data-n="10"></div>
+  </div>
+  <div class="flash"></div>
+  <div class="chint"><span>TOCA EL SELLO PARA ABRIR</span></div>
+</div>
+<div id="fx" aria-hidden="true"></div>
+<button id="mbtn" type="button" aria-label="Pausar o reanudar la música" onclick="toggleMusica()"><svg id="mIco" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
+<div id="yt"></div>
+
+<main>
+  <section class="sec mono" aria-label="Mis XV años, Eivery Nicoll">
+    <img class="img" src="monograma.webp" width="900" height="1598" alt="Mis XV Años · monograma E N">
+    <div class="ov rv"><p class="scr nm">Eivery Nicoll</p><p class="dt">15 · 01 · 2027</p></div>
+    <div class="spk" data-n="10" style="top:14%;bottom:30%;left:12%;right:12%"></div>
+  </section>
+
+  <section class="sec foto" aria-label="Eivery Nicoll">
+    <img class="img" src="foto.webp" width="900" height="1125" alt="Eivery Nicoll con vestido blanco y corona" loading="lazy">
+    <div class="ov rv"><p class="scr nm">Eivery Nicoll</p></div>
+    <div class="spk" data-n="8" style="top:8%;bottom:45%;left:20%;right:30%"></div>
+  </section>
+
+  <section class="sec frase" aria-label="Frase de Eivery Nicoll">
+    <svg class="bfly rv" viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M32 14v28"/><path d="M32 18C26 6 10 2 6 8c-4 6 4 16 14 18-8 2-12 10-8 14 4 4 14 0 20-12"/><path d="M32 18C38 6 54 2 58 8c4 6-4 16-14 18 8 2 12 10 8 14-4 4-14 0-20-12"/><path d="M32 14c-1-5-4-8-7-9M32 14c1-5 4-8 7-9"/></svg>
+    <p class="t rv">Como una mariposa que despliega sus alas por primera vez, hoy comienzo a volar hacia una nueva etapa de mi vida.</p>
+    <p class="t rv">Cada sueño, cada risa y cada abrazo me trajeron hasta aquí, y quiero que seas parte de este momento tan especial.</p>
+    <p class="scr sig rv">Eivery Nicoll</p>
+    <div class="sep rv"></div>
+  </section>
+
+  <section class="sec fecha" aria-label="Fecha y cuenta regresiva">
+    <svg class="crown rv" viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M6 26h52M8 26l-3-17 13 9 14-15 14 15 13-9-3 17"/><circle cx="5" cy="8" r="2" fill="currentColor"/><circle cx="32" cy="3" r="2.4" fill="currentColor"/><circle cx="59" cy="8" r="2" fill="currentColor"/></svg>
+    <p class="lead rv">Con la bendición de Dios y el amor de mi familia, celebro mis quince años y quiero que seas parte de este gran día.</p>
+    <p class="fday rv">VIERNES</p>
+    <div class="frow rv"><span>ENERO</span><b>15</b><span>2027</span></div>
+    <p class="fhr rv">7:00 P. M.</p>
+    <div class="cal rv"><p class="scr mes">Enero</p><div class="grid"><u>LU</u><u>MA</u><u>MI</u><u>JU</u><u>VI</u><u>SÁ</u><u>DO</u><b></b><b></b><b></b><b></b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b>10</b><b>11</b><b>12</b><b>13</b><b>14</b><b class="hit"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="17"/></svg>15</b><b>16</b><b>17</b><b>18</b><b>19</b><b>20</b><b>21</b><b>22</b><b>23</b><b>24</b><b>25</b><b>26</b><b>27</b><b>28</b><b>29</b><b>30</b><b>31</b></div></div>
+    <p class="scr cdt rv">Faltan…</p>
+    <div class="cd rv">
+      <div><b id="cd-d">00</b><small>DÍAS</small></div>
+      <div><b id="cd-h">00</b><small>HORAS</small></div>
+      <div><b id="cd-m">00</b><small>MIN</small></div>
+      <div><b id="cd-s">00</b><small>SEG</small></div>
+    </div>
+    <a class="btn rv" id="ics" download="XV-Eivery-Nicoll.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>AGENDAR LA FECHA</a>
+  </section>
+
+  <section class="sec rec" aria-label="Recepción y código de vestimenta">
+    <img class="img" src="recepcion.webp" width="900" height="2172" alt="" loading="lazy">
+    <div class="ov r1 rv">
+      <p class="scr">Recepción</p>
+      <p class="hr">7:00 P. M.</p>
+      <p class="nm">Salón Social<br>Consentimiento</p>
+      <p class="ad">Cl. 31 #2-44</p>
+      <a class="mapb" id="mapa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>VER UBICACIÓN</a>
+    </div>
+    <p class="ov v0 rv"><span class="scr">Código de vestimenta</span></p>
+    <div class="ov v1 rv">
+      <p class="k">INFORMAL</p>
+      <p class="tx">Todos de blanco</p>
+      <i class="w"></i>
+    </div>
+  </section>
+
+  <section class="sec sob" aria-label="Lluvia de sobres">
+    <svg class="env rv" viewBox="0 0 80 56"><rect x="2" y="6" width="76" height="48" rx="3" fill="#fbeff0" stroke="#c9927c" stroke-width="1.4"/><path d="M2 9l38 26 38-26" fill="#f3d3d7" stroke="#c9927c" stroke-width="1.4" stroke-linejoin="round"/><circle cx="40" cy="34" r="7.5" fill="#c97683"/><path d="M40 30v8M40 32c-2-3-5-3-5-1s3 3 5 2m0-1c2-3 5-3 5-1s-3 3-5 2m0 1c-2 1-4 2-3 3m3-3c2 1 4 2 3 3" stroke="#fbe9eb" stroke-width=".8" fill="none"/></svg>
+    <p class="scr rv">Lluvia de sobres</p>
+    <p class="t rv">Tu presencia es mi mejor regalo. Si deseas tener un detalle conmigo, tendré lluvia de sobres el día de mi celebración.</p>
+  </section>
+
+  <section class="sec cf" id="confirmar" aria-label="Confirmación de asistencia">
+    <p class="scr ttl rv">Confirma tu<br>asistencia</p>
+    <p class="sub rv">Tu compañía hará esta noche aún más especial. Confírmame si podrás acompañarme.</p>
+    <div class="pase rv" id="pase"><small>INVITACIÓN PARA</small><b id="paseN"></b><span id="paseP"></span></div>
+    <div class="form rv">
+      <label for="fNom">NOMBRE</label>
+      <input id="fNom" type="text" placeholder="Tu nombre completo" autocomplete="name">
+      <label>¿ASISTIRÁS?</label>
+      <div class="opts"><button class="opt" type="button" data-v="Sí, asistiré" onclick="pick(this)">Sí, asistiré</button><button class="opt" type="button" data-v="No podré asistir" onclick="pick(this)">No podré</button></div>
+      <label for="fCant">¿CUÁNTOS ASISTIRÁN?</label>
+      <select id="fCant"></select>
+      <label for="fMsg">MENSAJE PARA EIVERY (OPCIONAL)</label>
+      <textarea id="fMsg" placeholder="Unas palabras para Eivery Nicoll"></textarea>
+      <button class="btn" type="button" onclick="enviar()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>CONFIRMAR POR WHATSAPP</button>
+      <p class="fmsg" id="fErr"></p>
+    </div>
+  </section>
+
+  <section class="sec cierre" aria-label="Te espero">
+    <img class="img" src="teespero.webp" width="900" height="1597" alt="Te espero" loading="lazy">
+    <div class="ov rv"><p class="t">Gracias por ser parte de mi historia y por acompañarme a comenzar a volar.</p><p class="scr nm">Eivery Nicoll</p><p class="dt">15 · 01 · 2027</p></div>
+    <div class="spk" data-n="8" style="top:28%;bottom:38%;left:10%;right:10%"></div>
+  </section>
+
+  <footer class="brand">
+    <p>HECHO POR</p>
+    <h4>Invitaciones con Historias</h4>
+    <div class="ic">
+      <a href="https://www.instagram.com/invitacionesconhistorias/?hl=es-la" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://wa.link/24sddr" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+    </div>
+  </footer>
+</main>
+
+<script>
+const WHATSAPP='573138667503';
+const FECHA=new Date('2027-01-15T19:00:00-05:00');
+const LUGAR='Salón Social Consentimiento, Cl. 31 #2-44';
+const $=id=>document.getElementById(id);
+const MAPA='';
+
+$('mapa').href=MAPA||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(LUGAR));
+const Q=new URLSearchParams(location.search),QN=(Q.get('n')||'').trim(),QP=parseInt(Q.get('p'))||0;
+(function(){const s=$('fCant'),max=QP||12;for(let i=1;i<=max;i++){const o=document.createElement('option');o.value=i;o.textContent=i+(i==1?' persona':' personas');s.appendChild(o);}if(QP)s.value=QP;
+ if(QN){$('pase').classList.add('show');$('paseN').textContent=QN;$('paseP').textContent=QP?('Válido para '+QP+(QP==1?' persona':' personas')):'';$('fNom').value=QN;}})();
+
+/* destellos */
+document.querySelectorAll('.spk').forEach(s=>{const n=+s.dataset.n;for(let i=0;i<n;i++){const e=document.createElement('i');e.style.left=(5+Math.random()*88)+'%';e.style.top=(5+Math.random()*85)+'%';e.style.animationDelay=(Math.random()*3)+'s';e.style.animationDuration=(2.4+Math.random()*2)+'s';s.appendChild(e);}});
+
+/* conteo */
+function tick(){let s=Math.max(0,Math.floor((FECHA-new Date())/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+ $('cd-d').textContent=String(d).padStart(2,'0');$('cd-h').textContent=String(h).padStart(2,'0');$('cd-m').textContent=String(m).padStart(2,'0');$('cd-s').textContent=String(s).padStart(2,'0');}
+tick();setInterval(tick,1000);
+
+/* .ics */
+(function(){const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invitaciones con Historias//XV Eivery Nicoll//ES','BEGIN:VEVENT','UID:xv-eivery-20270115@invitacionesconhistorias','DTSTAMP:20261230T000000Z','DTSTART:20270116T000000Z','DTEND:20270116T060000Z','SUMMARY:XV años de Eivery Nicoll','LOCATION:Salón Social Consentimiento\\, Cl. 31 #2-44','DESCRIPTION:Te espero para celebrar mis XV años.','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ $('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);})();
+
+/* confirmación */
+let asis='';
+function pick(b){document.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));b.classList.add('sel');asis=b.dataset.v;$('fCant').disabled=asis.startsWith('No');}
+function enviar(){const n=$('fNom').value.trim(),m=$('fMsg').value.trim(),e=$('fErr');
+ if(!n){e.textContent='Escribe tu nombre para confirmar.';return;}
+ if(!asis){e.textContent='Elige si asistirás o no.';return;}
+ e.textContent='';let t=`🦋 Confirmación de asistencia – XV años de Eivery Nicoll\n\nNombre: ${n}\nRespuesta: ${asis}`;if(asis.startsWith('Sí'))t+=`\nPersonas: ${$('fCant').value}`;if(m)t+=`\nMensaje: ${m}`;
+ const url=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;let w=null;try{w=window.open(url,'_blank');}catch(_){}if(!w)location.href=url;}
+
+/* pétalos */
+function petalos(n){const fx=$('fx');for(let i=0;i<n;i++){setTimeout(()=>{const p=document.createElement('i');p.style.left=Math.random()*100+'vw';p.style.setProperty('--dx',(Math.random()*120-60)+'px');p.style.setProperty('--r',(Math.random()*540)+'deg');p.style.animationDuration=(6+Math.random()*5)+'s';fx.appendChild(p);setTimeout(()=>p.remove(),12000);},i*400);}}
+
+/* música */
+const MUSICA='rtOvBOTyX00';let yt=null,ytReady=false,sonando=false;
+window.onYouTubeIframeAPIReady=function(){yt=new YT.Player('yt',{videoId:MUSICA,playerVars:{autoplay:0,controls:0,loop:1,playlist:MUSICA,playsinline:1},events:{onReady:()=>{ytReady=true;}}});};
+(function(){const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);})();
+function playMusica(){if(!ytReady)return setTimeout(playMusica,300);try{yt.mute();yt.playVideo();setTimeout(()=>{yt.unMute();yt.setVolume(70);},250);sonando=true;$('mbtn').classList.add('show');}catch(_){}}
+function toggleMusica(){if(!yt)return;if(sonando){yt.pauseVideo();sonando=false;$('mIco').innerHTML='<path d="M8 5v14l11-7z"/>';}else{try{yt.unMute();}catch(_){}yt.playVideo();sonando=true;$('mIco').innerHTML='<path d="M7 5h3v14H7zM14 5h3v14h-3z"/>';}}
+
+/* apertura */
+let abierto=false;
+function abrir(){if(abierto)return;abierto=true;const c=$('cover');c.classList.add('open');playMusica();
+ setTimeout(()=>c.classList.add('flapup'),350);
+ setTimeout(()=>c.classList.add('flapback'),1000);
+ setTimeout(()=>c.classList.add('rise'),1450);
+ setTimeout(()=>c.classList.add('zoom'),2900);
+ setTimeout(()=>{c.classList.add('hide');document.body.classList.remove('lock');window.scrollTo(0,0);petalos(14);setInterval(()=>petalos(3),6000);},4900);
+ setTimeout(()=>c.remove(),6000);}
+$('cover').addEventListener('click',()=>abrir());
+
+/* aparición */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
